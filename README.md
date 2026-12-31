@@ -22,4 +22,4 @@ Con base en Sistemas Microinformáticos y Redes (SMR), actualmente me centro en 
 
 ---
 
-**Contacto:** [Portfolio](https://adrixtyle-coder.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/adri%C3%A1n-santos-cami%C3%B1a-04317a151/) · [adrixtylepro@gmail.com](mailto:adrixtylepro@gmail.com)
+**Contacto:** [Portfolio](https://adrixtyle-coder.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/adrian-santos-camina/) · adrixtylepro@gmail.com
