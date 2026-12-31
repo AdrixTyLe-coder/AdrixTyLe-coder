@@ -1,14 +1,25 @@
-### Hola, soy Adrián Santos
+## Adrián Santos
 
-Estudiante de **2º de DAM** (Desarrollo de Aplicaciones Multiplataforma) y Técnico en SMR. Me gusta construir herramientas prácticas, ligeras y centradas en resolver problemas reales del día a día.
+*Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM) · Pontevedra*
 
-#### Tecnologías
-- **Backend y escritorio:** Java, XML
-- **Web:** HTML5, CSS3, JavaScript (Vanilla)
-- **Bases de datos:** MySQL, Oracle SQL
+Con base en Sistemas Microinformáticos y Redes (SMR), actualmente me centro en el desarrollo con Java, SQL y aplicaciones web y multiplataforma orientadas a resolver problemas prácticos.
 
-#### Proyectos
-- **[AXIS — Workout Tracker](https://github.com/AdrixTyLe-coder/axis-gym)** — PWA móvil hecha con JavaScript puro para registrar entrenamientos de fuerza, descansos y progresión de cargas con almacenamiento local.
-- **[Gestor de Presupuestos](https://github.com/AdrixTyLe-coder/gestor-presupuestos)** — Web app móvil para crear y exportar presupuestos en PDF pensada para uso rápido en obra.
-- **[Analista de Intención (Chrome Extension)](https://github.com/AdrixTyLe-coder/analista-intencion-chrome-extension)** — Extensión de navegador para resumir correos y detectar su intención principal desde Gmail.
-- **[Portfolio personal](https://github.com/AdrixTyLe-coder/portfolio)** — Web estática minimalista con mis proyectos y contacto.
+---
+
+### Proyectos principales
+
+| Proyecto | Descripción | Enlace |
+| :--- | :--- | :--- |
+| **Tour Virtual 3D · IES Chan do Monte** | Recorrido interactivo 3D y fotográfico (`React`, `Three.js`, `Tailwind`). | [Ver demo](https://tour-chan-do-monte.netlify.app/) *(código privado)* |
+| **Axis Gym** | App web (PWA) de seguimiento de entrenamientos, series y progresión de cargas (`JavaScript`, `HTML/CSS`, `LocalStorage`). | [Repositorio](https://github.com/AdrixTyLe-coder/axis-gym) · [Demo](https://adrixtyle-coder.github.io/axis-gym/) |
+| **Portfolio personal** | Selección de proyectos, formación y contacto. | [Ver web](https://adrixtyle-coder.github.io/portfolio/) |
+
+### Stack habitual
+
+- **Backend & Datos:** `Java` · `MySQL` · `SQL`
+- **Frontend & Web:** `React` · `JavaScript` · `HTML/CSS` · `Tailwind` · `Three.js`
+- **Herramientas:** `Git` · `GitHub` · `Vite` · `Linux`
+
+---
+
+**Contacto:** [Portfolio](https://adrixtyle-coder.github.io/portfolio/) · [adrixtylepro@gmail.com](mailto:adrixtylepro@gmail.com)
