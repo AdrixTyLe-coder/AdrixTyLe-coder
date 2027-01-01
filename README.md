@@ -10,7 +10,7 @@ Con base en Sistemas Microinformáticos y Redes (SMR), actualmente me centro en 
 
 | Proyecto | Descripción | Enlace |
 | :--- | :--- | :--- |
-| **Tour Virtual 3D · IES Chan do Monte** | Recorrido interactivo 3D y fotográfico (`React`, `Three.js`, `Tailwind`). | [Ver demo](https://tour-chan-do-monte.netlify.app/) *(código privado)* |
+| **Tour Virtual 3D · IES Chan do Monte** | Recorrido interactivo 3D y fotográfico (`React`, `Three.js`, `Tailwind`). | [Ver demo](https://tour-chan-do-monte.onrender.com/) *(código privado)* |
 | **Axis Gym** | App web (PWA) de seguimiento de entrenamientos, series y progresión de cargas (`JavaScript`, `HTML/CSS`, `LocalStorage`). | [Repositorio](https://github.com/AdrixTyLe-coder/axis-gym) · [Demo](https://adrixtyle-coder.github.io/axis-gym/) |
 | **Portfolio personal** | Selección de proyectos, formación y contacto. | [Ver web](https://adrixtyle-coder.github.io/portfolio/) |
 
